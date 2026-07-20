@@ -1,50 +1,67 @@
-# Welcome to your Expo app 👋
+# 🏗️ Smart Field Survey & Inspection App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A powerful React Native mobile application designed for civil engineers, site inspectors, and surveyors to easily document field inspections with photographic evidence, GPS coordinates, and representative contacts.
 
-## Get started
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
-1. Install dependencies
+## ✨ Key Features
 
+- **📸 Camera Module:** Capture high-quality site photos directly within the app and auto-timestamp them.
+- **📍 GPS Location Tracking:** Pinpoint the exact location of the inspection using device GPS (Latitude, Longitude, and Accuracy radius).
+- **📋 Clipboard Integration:** Quickly paste extensive field notes and remarks directly into the survey draft.
+- **👥 Contact Selector:** Link surveys to specific client representatives or site managers from your phone's address book.
+- **🗂️ Local History Management:** View, search, and filter past surveys by priority. 
+- **🔍 Detailed Preview:** Review all collected data in a clean, comprehensive modal before submitting the final report.
+
+## 🚀 Tech Stack
+
+- **Framework:** React Native
+- **Platform:** Expo (SDK 54)
+- **Routing:** expo-router (File-based navigation)
+- **State Management:** React Context API
+- **Language:** JavaScript & TypeScript
+
+## 📱 Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Ankit-kumar17/smart-field-survey-app.git
+   cd smart-field-survey-app/survey
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Start the development server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run on your device**
+   - Download the **Expo Go** app on your iOS or Android device.
+   - Scan the QR code presented in your terminal or browser.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📂 Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+survey/
+├── app/                  # Application screens (Routing)
+│   ├── (tabs)/           # Bottom tab navigation screens
+│   ├── camera.jsx        # Camera module screen
+│   ├── location.jsx      # GPS fetch screen
+│   ├── contacts.jsx      # Contact picker screen
+│   ├── clipboard.jsx     # Notes input screen
+│   └── settings.jsx      # App settings
+├── components/           # Reusable UI components (Buttons, Cards, Modals)
+├── context/              # SurveyContext for global state management
+└── assets/               # Images, fonts, and icons
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 👨‍💻 Developer Information
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **Developer:** Ankit Kumar
+- **Roll Number:** 2026CS88
+- **Project:** React Native Mini Project
